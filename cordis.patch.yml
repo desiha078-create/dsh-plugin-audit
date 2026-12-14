@@ -1,0 +1,4 @@
+# dsh-plugin-audit bundle layer
+- insert:
+    - id: plugin-audit
+      name: 'dsh-plugin-audit'
