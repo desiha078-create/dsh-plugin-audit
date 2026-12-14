@@ -1,0 +1,22 @@
+{
+  "name": "dsh-plugin-audit",
+  "version": "0.1.0",
+  "description": "Security audit slash command for DSH plugins: /audit <pluginDir> scans runtime code and reports risky capabilities with declared/observed capability profile.",
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./package.json": "./package.json"
+  },
+  "files": ["index.js", "cordis.patch.yml", "README.md"],
+  "keywords": ["dsh", "dsh-plugin", "deepseek-harness", "security", "audit", "plugin"],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "MIT"
+}
